@@ -116,12 +116,12 @@ console.log('SCP - Sistema de Cadastro de Produtos, seja Bem vindo(a)!');
 function menuPrincipal() { // Exibe o menu principal
     while (true) {
         console.log('\n------- MENU DE OPÇÕES -------');
-        console.log('[1]. Cadastrar produto: ');
-        console.log('[2]. Listar produtos');
-        console.log('[3]. Buscar produto pelo nome');
-        console.log('[4]. Editar produto');
-        console.log('[5]. Remover produto');
-        console.log('[0]. Sair');
+        console.log('[1] Cadastrar produto: ');
+        console.log('[2] Listar produtos');
+        console.log('[3] Buscar produto pelo nome');
+        console.log('[4] Editar produto');
+        console.log('[5] Remover produto');
+        console.log('[0] Sair');
         console.log('--------------------------------');
 
         let opcao = prompt('Escolha uma opção: ');
@@ -129,6 +129,7 @@ function menuPrincipal() { // Exibe o menu principal
         if (opcao === '1') {
             let itemAdicionar = prompt('Qual item deseja adicionar? ');
             const preco = parseFloat(prompt('Digite o preço do produto: '));
+            let precoString = preco.toString().replace(',', '.');
             const quantidade = parseInt(prompt('Digite a quantidade do produto: '), 10);
             adicionarItem(itemAdicionar, preco, quantidade);
 
